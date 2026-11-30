@@ -28,13 +28,13 @@ variable "protection" {
 variable "iso_file_id" {
   description = "Installer ISO in the CD drive; null = no CD drive."
   type        = string
-  default     = "local:iso/LongQT-OpenCore-v0.7.iso" # becomes "none" after initial setup
+  default     = "none" # was "local:iso/LongQT-OpenCore-v0.7.iso" before initial setup
 }
 
 variable "gpu_primary" {
   description = "x-vga on the card (output to the monitor). false only until Windows + the NVIDIA driver are installed."
   type        = bool
-  default     = false # becomes true after inital setup
+  default     = true # was false before inital setup
 }
 
 variable "agent_enabled" {

@@ -42,7 +42,7 @@ module "vm" {
   # gpu_primary = false only for a from-scratch install: OVMF has no GOP for
   # the card, so the installer needs the emulated VGA + noVNC until the NVIDIA
   # driver is in.
-  vga_type = var.gpu_primary ? null : "std"
+  vga_type = var.gpu_primary ? "none" : "std"
 
   hostpci = [
     { mapping = "gtx1660s", xvga = var.gpu_primary },
